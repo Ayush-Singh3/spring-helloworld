@@ -10,4 +10,9 @@ public class HelloWorldController {
     public String index() {
         return "Hello World";
     }
+
+    @RequestMapping("/security")
+    public String security() {
+        return "Security endpoint active";
+    }
 }

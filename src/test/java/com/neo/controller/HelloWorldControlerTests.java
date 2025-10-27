@@ -34,4 +34,12 @@ public class HelloWorldControlerTests {
                 .andReturn();
     }
 
+    @Test
+    public void getSecurityStatus() throws Exception {
+        mvc.perform(MockMvcRequestBuilders.get("/security").accept(MediaType.APPLICATION_JSON))
+                .andExpect(MockMvcResultMatchers.status().isOk())
+                .andDo(MockMvcResultHandlers.print())
+                .andReturn();
+    }
+
 }

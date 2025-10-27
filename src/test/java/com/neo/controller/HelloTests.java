@@ -36,4 +36,11 @@ public class HelloTests {
                 .andExpect(content().string(equalTo("Hello World")));
     }
 
+    @Test
+    public void getSecurityStatus() throws Exception {
+        mvc.perform(MockMvcRequestBuilders.get("/security").accept(MediaType.APPLICATION_JSON))
+                .andExpect(status().isOk())
+                .andExpect(content().string(equalTo("Security endpoint active")));
+    }
+
 }
