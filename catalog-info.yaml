@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: spring-2.x
+  description: A software component for managing and deploying Spring 2.x applications, providing robust features for enterprise-level Java applications.
+  annotations:
+    github.com/project-slug: Ayush-Singh3/spring-2.x
+    jira/project-key: SCRUM
+    jira/label: backstage-component:spring-2.x
+spec:
+  type: application
+  owner: ICS
+  lifecycle: production
